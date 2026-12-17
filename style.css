@@ -1,1 +1,114 @@
+:root {
+  --bg: #0a0f0d;
+  --card: #111a16;
+  --text: #e6fff2;
+  --muted: #7fa593;
+  --accent: #00ff88;
+  --red: #ff3b5c;
+  --border: #1f3a2d;
+}
 
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+header, footer {
+  text-align: center;
+  padding: 20px 16px;
+}
+
+header h1 {
+  margin: 0;
+  color: var(--accent);
+  text-shadow: 0 0 12px var(--accent);
+  letter-spacing: 2px;
+}
+
+header p, footer p { margin: 4px 0 0; color: var(--muted); }
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 16px;
+  display: grid;
+  gap: 16px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 0 14px rgba(0, 255, 136, 0.08);
+}
+
+.card h2 { margin: 0 0 12px; font-size: 1.1rem; color: var(--accent); }
+
+form { display: grid; gap: 8px; }
+
+label { color: var(--muted); font-size: 0.9rem; }
+
+select, input {
+  width: 100%;
+  padding: 10px;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+select:focus, input:focus, button:focus-visible {
+  outline: 2px solid var(--accent);
+}
+
+button {
+  margin-top: 8px;
+  padding: 12px;
+  background: var(--accent);
+  color: #04120b;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 10px var(--accent);
+}
+
+button:disabled { opacity: 0.5; cursor: wait; }
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.row:last-child { border-bottom: none; }
+
+.badge {
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.urgent { background: var(--red); color: #fff; }
+.normal { background: var(--accent); color: #04120b; }
+
+.state { color: var(--muted); text-align: center; padding: 8px 0; }
+.error { color: var(--red); }
+.success { color: var(--accent); }
+
+#message { min-height: 1.4em; margin: 8px 0 0; }
+
+footer { margin-top: 16px; border-top: 1px solid var(--border); }
