@@ -1,9 +1,10 @@
-const SUPABASE_URL = 'https://paeoygigdseofgddbmpe.supabase.co';
-const SUPABASE_KEY = 'sb_publishable_bAz3s_fGZRQISRAL4dkapw_p7FlTz1g';
-const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
-
-const form = document.getElementById('report-form');
-const districtSelect = document.getElementById('district');
+// Fill the district dropdown from logic.js
+DISTRICTS.forEach(d => {
+  const opt = document.createElement('option');
+  opt.value = d;
+  opt.textContent = d;
+  districtSelect.appendChild(opt);
+});
 const messageEl = document.getElementById('message');
 const totalsEl = document.getElementById('totals');
 const averagesEl = document.getElementById('averages');
